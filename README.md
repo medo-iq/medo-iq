@@ -1,38 +1,25 @@
-<table>
-  <tr>
-    <td width="170" align="center" valign="middle">
-      <a href="https://github.com/medo-iq">
-        <img src="./assets/ahmed-majid-avatar.png" width="150" height="150" alt="Portrait of Ahmed Majid" />
-      </a>
-    </td>
-    <td valign="middle">
-      <h1><code>Ahmed Majid</code></h1>
-      <p><strong>Software Engineer · Flutter Developer · UI/UX Designer · Open Source</strong></p>
-      <p>Building adaptive mobile experiences, developer tools, and reliable software systems.</p>
-      <p>
-        <a href="https://babil-it.com"><img src="https://img.shields.io/badge/Website-babil--it.com-0969DA?style=flat-square" alt="Ahmed Majid website" /></a>
-        <a href="https://www.linkedin.com/in/ahmed-majid-437256237"><img src="https://img.shields.io/badge/LinkedIn-Ahmed_Majid-0A66C2?style=flat-square&amp;logo=linkedin&amp;logoColor=white" alt="Ahmed Majid on LinkedIn" /></a>
-        <a href="https://x.com/od_331"><img src="https://img.shields.io/badge/X-@od__331-24292F?style=flat-square&amp;logo=x&amp;logoColor=white" alt="Ahmed Majid on X" /></a>
-        <a href="https://od_331.t.me"><img src="https://img.shields.io/badge/Telegram-@od__331-26A5E4?style=flat-square&amp;logo=telegram&amp;logoColor=white" alt="Ahmed Majid on Telegram" /></a>
-      </p>
-    </td>
-  </tr>
-</table>
+<div align="center">
+
+<h1>Ahmed Majid</h1>
+
+<p><strong>Software Engineer · Mobile &amp; Backend Developer</strong></p>
+
+<p>Building adaptive mobile experiences, developer tools, and reliable software systems.</p>
+
+<p>
+  <a href="https://babil-it.com"><img src="https://img.shields.io/badge/Website-30363D?style=for-the-badge&amp;logo=googlechrome&amp;logoColor=white" height="28" alt="Ahmed Majid website" /></a>&nbsp;
+  <a href="https://www.linkedin.com/in/ahmed-majid-437256237"><img src="https://img.shields.io/badge/LinkedIn-30363D?style=for-the-badge&amp;logo=linkedin&amp;logoColor=white" height="28" alt="Ahmed Majid on LinkedIn" /></a>&nbsp;
+  <a href="https://x.com/od_331"><img src="https://img.shields.io/badge/X-30363D?style=for-the-badge&amp;logo=x&amp;logoColor=white" height="28" alt="Ahmed Majid on X" /></a>&nbsp;
+  <a href="https://od_331.t.me"><img src="https://img.shields.io/badge/Telegram-30363D?style=for-the-badge&amp;logo=telegram&amp;logoColor=white" height="28" alt="Ahmed Majid on Telegram" /></a>
+</p>
+
+</div>
 
 ## About
 
-I build mobile applications and adaptive interfaces, with an emphasis on maintainable Flutter architecture, clear interaction design, and dependable API integrations.
+I build **mobile applications and adaptive interfaces**, with an emphasis on maintainable Flutter architecture, clear interaction design, and dependable API integrations.
 
-My work also spans backend services, developer tooling, security-aware engineering, and open-source projects where product quality and implementation quality need to stay aligned.
-
-## Current Focus
-
-| Focus | Working areas |
-| --- | --- |
-| **Mobile Engineering** | Flutter · Dart · Adaptive UI · Application architecture |
-| **Product / UI Design** | Design systems · Responsive layouts · Interaction design |
-| **Backend & APIs** | REST · GraphQL · WebSockets · Go · Python |
-| **Security / Systems** | Secure design · Linux · Networking · Deployment |
+My work also spans **backend services, developer tooling, security-aware engineering, and open-source projects** where product quality and implementation quality need to stay aligned.
 
 ## Core Stack
 
