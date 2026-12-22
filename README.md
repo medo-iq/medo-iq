@@ -36,134 +36,65 @@ My work also spans backend services, developer tooling, security-aware engineeri
 
 ## Core Stack
 
-**Mobile**
-
 <p>
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/flutter/flutter-original.svg" width="38" height="38" alt="Flutter" />&nbsp;&nbsp;
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/dart/dart-original.svg" width="38" height="38" alt="Dart" />&nbsp;&nbsp;
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/swift/swift-original.svg" width="38" height="38" alt="Swift" />&nbsp;&nbsp;
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/android/android-original.svg" width="38" height="38" alt="Android" />&nbsp;&nbsp;
-  <img src="https://cdn.simpleicons.org/apple/8C959F" width="38" height="38" alt="Apple platforms" />&nbsp;&nbsp;
-  <img src="https://cdn.simpleicons.org/expo/8C959F" width="38" height="38" alt="React Native" />
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/flutter/flutter-original.svg" width="38" height="38" alt="Flutter" title="Flutter" />&nbsp; 
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/dart/dart-original.svg" width="38" height="38" alt="Dart" title="Dart" />&nbsp; 
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/swift/swift-original.svg" width="38" height="38" alt="Swift" title="Swift" />&nbsp; 
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/android/android-original.svg" width="38" height="38" alt="Android" title="Android" />&nbsp; 
+  <img src="https://cdn.simpleicons.org/apple/8C959F" width="38" height="38" alt="Apple platforms" title="Apple platforms" />&nbsp; 
+  <img src="https://cdn.simpleicons.org/expo/8C959F" width="38" height="38" alt="Expo (React Native)" title="Expo (React Native)" />&nbsp; 
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/go/go-original.svg" width="38" height="38" alt="Go" title="Go" />&nbsp; 
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/python/python-original.svg" width="38" height="38" alt="Python" title="Python" />&nbsp; 
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/nodejs/nodejs-original.svg" width="38" height="38" alt="Node.js" title="Node.js" />&nbsp; 
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/typescript/typescript-original.svg" width="38" height="38" alt="TypeScript" title="TypeScript" />&nbsp; 
+  <img src="https://cdn.simpleicons.org/nestjs/E0234E" width="38" height="38" alt="NestJS" title="NestJS" />&nbsp; 
+  <img src="https://cdn.simpleicons.org/fastify/8C959F" width="38" height="38" alt="Fastify" title="Fastify" />&nbsp; 
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/javascript/javascript-original.svg" width="38" height="38" alt="JavaScript" title="JavaScript" />&nbsp; 
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/react/react-original.svg" width="38" height="38" alt="React" title="React" />&nbsp; 
+  <img src="https://cdn.simpleicons.org/nextdotjs/8C959F" width="38" height="38" alt="Next.js" title="Next.js" />&nbsp; 
+  <img src="https://cdn.simpleicons.org/tailwindcss/06B6D4" width="38" height="38" alt="Tailwind CSS" title="Tailwind CSS" />&nbsp; 
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/postgresql/postgresql-original.svg" width="38" height="38" alt="PostgreSQL" title="PostgreSQL" />&nbsp; 
+  <img src="https://cdn.simpleicons.org/neon/00E599" width="38" height="38" alt="Neon" title="Neon" />&nbsp; 
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/mongodb/mongodb-original.svg" width="38" height="38" alt="MongoDB" title="MongoDB" />&nbsp; 
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/sqlite/sqlite-original.svg" width="38" height="38" alt="SQLite" title="SQLite" />&nbsp; 
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/firebase/firebase-original.svg" width="38" height="38" alt="Firebase" title="Firebase" />&nbsp; 
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/supabase/supabase-original.svg" width="38" height="38" alt="Supabase" title="Supabase" />&nbsp; 
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/swagger/swagger-original.svg" width="38" height="38" alt="REST APIs" title="REST APIs" />&nbsp; 
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/graphql/graphql-plain.svg" width="38" height="38" alt="GraphQL" title="GraphQL" />&nbsp; 
+  <img src="https://cdn.simpleicons.org/socketdotio/8C959F" width="38" height="38" alt="WebSockets" title="WebSockets" />&nbsp; 
+  <img src="https://cdn.simpleicons.org/agora/099DFD" width="38" height="38" alt="Agora RTC" title="Agora RTC" />&nbsp; 
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/linux/linux-original.svg" width="38" height="38" alt="Linux" title="Linux" />&nbsp; 
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/docker/docker-original.svg" width="38" height="38" alt="Docker" title="Docker" />&nbsp; 
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/cplusplus/cplusplus-original.svg" width="38" height="38" alt="C++" title="C++" />&nbsp; 
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/bash/bash-original.svg" width="38" height="38" alt="Bash" title="Bash" />&nbsp; 
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/git/git-original.svg" width="38" height="38" alt="Git" title="Git" />&nbsp; 
+  <img src="https://cdn.simpleicons.org/github/8C959F" width="38" height="38" alt="GitHub" title="GitHub" />&nbsp; 
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/vscode/vscode-original.svg" width="38" height="38" alt="Visual Studio Code" title="Visual Studio Code" />&nbsp; 
+  <img src="https://cdn.simpleicons.org/vercel/8C959F" width="38" height="38" alt="Vercel" title="Vercel" />&nbsp; 
+  <img src="https://skillicons.dev/icons?i=aws&amp;theme=dark" width="38" height="38" alt="Amazon Web Services" title="Amazon Web Services" />&nbsp; 
+  <img src="https://cdn.simpleicons.org/owasp/8C959F" width="38" height="38" alt="Application Security" title="Application Security" />&nbsp; 
+  <img src="https://cdn.simpleicons.org/kong/8C959F" width="38" height="38" alt="API Security" title="API Security" />&nbsp; 
+  <img src="https://cdn.simpleicons.org/jsonwebtokens/8C959F" width="38" height="38" alt="JWT" title="JWT" />&nbsp; 
+  <img src="https://cdn.simpleicons.org/auth0/EB5424" width="38" height="38" alt="RBAC and identity" title="RBAC and identity" />&nbsp; 
+  <img src="https://cdn.simpleicons.org/metasploit/2596CD" width="38" height="38" alt="Penetration Testing" title="Penetration Testing" />&nbsp; 
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/figma/figma-original.svg" width="38" height="38" alt="Figma" title="Figma" />&nbsp; 
+  <img src="https://cdn.simpleicons.org/materialdesign/757575" width="38" height="38" alt="UI/UX" title="UI/UX" />&nbsp; 
+  <img src="https://cdn.simpleicons.org/storybook/FF4785" width="38" height="38" alt="Design Systems" title="Design Systems" />&nbsp; 
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/css3/css3-original.svg" width="38" height="38" alt="Adaptive UI" title="Adaptive UI" />&nbsp; 
+  <img src="https://cdn.simpleicons.org/rive/8C959F" width="38" height="38" alt="Rive" title="Rive" />&nbsp; 
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/aftereffects/aftereffects-original.svg" width="38" height="38" alt="After Effects" title="After Effects" />&nbsp; 
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/blender/blender-original.svg" width="38" height="38" alt="Blender" title="Blender" />&nbsp; 
+  <img src="https://cdn.simpleicons.org/uml/8C959F" width="38" height="38" alt="Clean Architecture" title="Clean Architecture" />&nbsp; 
+  <img src="https://cdn.simpleicons.org/solid/8C959F" width="38" height="38" alt="SOLID principles" title="SOLID principles" />&nbsp; 
+  <img src="https://cdn.simpleicons.org/pwa/5A0FC8" width="38" height="38" alt="Offline-First" title="Offline-First" />&nbsp; 
+  <img src="https://cdn.simpleicons.org/webrtc/8C959F" width="38" height="38" alt="Realtime Systems" title="Realtime Systems" />&nbsp; 
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/githubactions/githubactions-original.svg" width="38" height="38" alt="GitHub Actions and CI/CD" title="GitHub Actions and CI/CD" />&nbsp; 
+  <img src="https://cdn.jsdelivr.net/npm/@lobehub/icons-static-svg@latest/icons/codex-color.svg" width="38" height="38" alt="Codex" title="Codex" />&nbsp; 
+  <img src="https://cdn.simpleicons.org/anthropic/8C959F" width="38" height="38" alt="Claude Code" title="Claude Code" />&nbsp; 
+  <img src="https://cdn.simpleicons.org/githubcopilot/8C959F" width="38" height="38" alt="GitHub Copilot" title="GitHub Copilot" />&nbsp; 
+  <img src="https://cdn.simpleicons.org/cursor/8C959F" width="38" height="38" alt="Cursor" title="Cursor" />&nbsp; 
+  <img src="https://cdn.simpleicons.org/modelcontextprotocol/8C959F" width="38" height="38" alt="Model Context Protocol" title="Model Context Protocol" />
 </p>
-
-**Backend**
-
-<p>
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/go/go-original.svg" width="38" height="38" alt="Go" />&nbsp;&nbsp;
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/python/python-original.svg" width="38" height="38" alt="Python" />&nbsp;&nbsp;
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/nodejs/nodejs-original.svg" width="38" height="38" alt="Node.js" />&nbsp;&nbsp;
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/typescript/typescript-original.svg" width="38" height="38" alt="TypeScript" />&nbsp;&nbsp;
-  <img src="https://cdn.simpleicons.org/nestjs/E0234E" width="38" height="38" alt="NestJS" />&nbsp;&nbsp;
-  <img src="https://cdn.simpleicons.org/fastify/8C959F" width="38" height="38" alt="Fastify" />
-</p>
-
-**Web**
-
-<p>
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/javascript/javascript-original.svg" width="38" height="38" alt="JavaScript" />&nbsp;&nbsp;
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/react/react-original.svg" width="38" height="38" alt="React" />&nbsp;&nbsp;
-  <img src="https://cdn.simpleicons.org/nextdotjs/8C959F" width="38" height="38" alt="Next.js" />&nbsp;&nbsp;
-  <img src="https://cdn.simpleicons.org/tailwindcss/06B6D4" width="38" height="38" alt="Tailwind CSS" />
-</p>
-
-**Data**
-
-<p>
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/postgresql/postgresql-original.svg" width="38" height="38" alt="PostgreSQL" />&nbsp;&nbsp;
-  <img src="https://cdn.simpleicons.org/neon/00E599" width="38" height="38" alt="Neon" />&nbsp;&nbsp;
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/mongodb/mongodb-original.svg" width="38" height="38" alt="MongoDB" />&nbsp;&nbsp;
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/sqlite/sqlite-original.svg" width="38" height="38" alt="SQLite" />&nbsp;&nbsp;
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/firebase/firebase-original.svg" width="38" height="38" alt="Firebase" />&nbsp;&nbsp;
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/supabase/supabase-original.svg" width="38" height="38" alt="Supabase" />
-</p>
-
-**APIs & Realtime**
-
-<p>
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/swagger/swagger-original.svg" width="38" height="38" alt="REST APIs" />&nbsp;&nbsp;
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/graphql/graphql-plain.svg" width="38" height="38" alt="GraphQL" />&nbsp;&nbsp;
-  <img src="https://cdn.simpleicons.org/socketdotio/8C959F" width="38" height="38" alt="WebSockets" />&nbsp;&nbsp;
-  <img src="https://cdn.simpleicons.org/agora/099DFD" width="38" height="38" alt="Agora RTC" />
-</p>
-
-**Infrastructure**
-
-<p>
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/linux/linux-original.svg" width="38" height="38" alt="Linux" />&nbsp;&nbsp;
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/docker/docker-original.svg" width="38" height="38" alt="Docker" />&nbsp;&nbsp;
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/cplusplus/cplusplus-original.svg" width="38" height="38" alt="C++" />&nbsp;&nbsp;
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/bash/bash-original.svg" width="38" height="38" alt="Bash" />&nbsp;&nbsp;
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/git/git-original.svg" width="38" height="38" alt="Git" />&nbsp;&nbsp;
-  <img src="https://cdn.simpleicons.org/github/8C959F" width="38" height="38" alt="GitHub" />&nbsp;&nbsp;
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/vscode/vscode-original.svg" width="38" height="38" alt="Visual Studio Code" />&nbsp;&nbsp;
-  <img src="https://cdn.simpleicons.org/vercel/8C959F" width="38" height="38" alt="Vercel" />&nbsp;&nbsp;
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/amazonwebservices/amazonwebservices-plain-wordmark.svg" width="46" height="38" alt="Amazon Web Services" />
-</p>
-
-**Security**
-
-<p>
-  <img src="https://cdn.simpleicons.org/owasp/8C959F" width="38" height="38" alt="Application Security" />&nbsp;&nbsp;
-  <img src="https://cdn.simpleicons.org/kong/003459" width="38" height="38" alt="API Security" />&nbsp;&nbsp;
-  <img src="https://cdn.simpleicons.org/jsonwebtokens/8C959F" width="38" height="38" alt="JWT" />&nbsp;&nbsp;
-  <img src="https://cdn.simpleicons.org/auth0/EB5424" width="38" height="38" alt="RBAC and identity" />&nbsp;&nbsp;
-  <img src="https://cdn.simpleicons.org/metasploit/2596CD" width="38" height="38" alt="Penetration Testing" />
-</p>
-
-**Design**
-
-<p>
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/figma/figma-original.svg" width="38" height="38" alt="Figma" />&nbsp;&nbsp;
-  <img src="https://cdn.simpleicons.org/materialdesign/757575" width="38" height="38" alt="UI/UX" />&nbsp;&nbsp;
-  <img src="https://cdn.simpleicons.org/storybook/FF4785" width="38" height="38" alt="Design Systems" />&nbsp;&nbsp;
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/css3/css3-original.svg" width="38" height="38" alt="Adaptive UI" />&nbsp;&nbsp;
-  <img src="https://cdn.simpleicons.org/rive/8C959F" width="38" height="38" alt="Rive" />&nbsp;&nbsp;
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/aftereffects/aftereffects-original.svg" width="38" height="38" alt="After Effects" />&nbsp;&nbsp;
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/blender/blender-original.svg" width="38" height="38" alt="Blender" />
-</p>
-
-**Engineering**
-
-<p>
-  <img src="https://cdn.simpleicons.org/uml/8C959F" width="38" height="38" alt="Clean Architecture" />&nbsp;&nbsp;
-  <img src="https://cdn.simpleicons.org/solid/5E5E5E" width="38" height="38" alt="SOLID principles" />&nbsp;&nbsp;
-  <img src="https://cdn.simpleicons.org/pwa/5A0FC8" width="38" height="38" alt="Offline-First" />&nbsp;&nbsp;
-  <img src="https://cdn.simpleicons.org/webrtc/333333" width="38" height="38" alt="Realtime Systems" />&nbsp;&nbsp;
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/githubactions/githubactions-original.svg" width="38" height="38" alt="GitHub Actions and CI/CD" />
-</p>
-
-**AI Engineering**
-
-<p>
-  <img src="https://cdn.jsdelivr.net/npm/@lobehub/icons-static-svg@latest/icons/codex-color.svg" width="38" height="38" alt="Codex" />&nbsp;&nbsp;
-  <img src="https://cdn.simpleicons.org/anthropic/8C959F" width="38" height="38" alt="Claude Code" />&nbsp;&nbsp;
-  <img src="https://cdn.simpleicons.org/githubcopilot/8C959F" width="38" height="38" alt="GitHub Copilot" />&nbsp;&nbsp;
-  <img src="https://cdn.simpleicons.org/cursor/8C959F" width="38" height="38" alt="Cursor" />&nbsp;&nbsp;
-  <img src="https://cdn.simpleicons.org/modelcontextprotocol/8C959F" width="38" height="38" alt="Model Context Protocol" />
-</p>
-
-## GitHub Activity
-
-<div align="center">
-
-<picture>
-  <source
-    media="(prefers-color-scheme: dark)"
-    srcset="https://raw.githubusercontent.com/medo-iq/medo-iq/refs/heads/output/github-dashboard-dark.svg"
-  />
-  <source
-    media="(prefers-color-scheme: light)"
-    srcset="https://raw.githubusercontent.com/medo-iq/medo-iq/refs/heads/output/github-dashboard-light.svg"
-  />
-  <img
-    src="https://raw.githubusercontent.com/medo-iq/medo-iq/refs/heads/output/github-dashboard-light.svg"
-    width="100%"
-    alt="Ahmed Majid GitHub activity dashboard"
-  />
-</picture>
-
-</div>
 
 ## Connect
 
